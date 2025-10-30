@@ -1,8 +1,7 @@
 {
-  "name": "jenkins-server",
+  "name": "@iflow-mcp/jenkins-server",
   "version": "0.1.0",
   "description": "Jenkins Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
     "jenkins-server": "./build/index.js"
